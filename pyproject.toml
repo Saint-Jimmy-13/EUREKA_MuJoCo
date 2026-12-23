@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eureka-mujoco"
 version = "0.1.0"
-description = "Evolutionary LLM reward design (EUREKA) adapted to Gymnasium MuJoCo with PPO"
+description = "Evolutionary LLM reward design (EUREKA) on Gymnasium (MuJoCo & Box2D) with PPO"
 readme = "README.md"
 requires-python = ">=3.10"
 

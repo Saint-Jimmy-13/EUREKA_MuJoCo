@@ -15,6 +15,7 @@ runs/
 outputs/
 logs/
 *.zip
+*.pkl
 *.pt
 *.pth
 *.mp4

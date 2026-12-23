@@ -24,4 +24,4 @@ eval:
 eureka:
   n_iterations: 4
   n_candidates: 4
-  model: gpt-4o-mini
+  model: gemini-2.5-flash   # Update to the exact Gemini Flash model ID from Google AI Studio
