@@ -1,0 +1,27 @@
+env_id: Hopper-v5
+task_name: hopper
+task_description: "Make the one-legged hopper hop forward as fast and far as possible without falling."
+
+ppo:
+  total_timesteps: 400000
+  n_envs: 8
+  device: cpu
+  n_steps: 256        # 256 * 8 = 2048 steps collected per PPO rollout update
+  batch_size: 64
+  n_epochs: 10
+  learning_rate: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  normalize_obs: true
+  normalize_reward: true
+
+eval:
+  n_checkpoints: 10
+  n_eval_episodes: 10
+
+eureka:
+  n_iterations: 4
+  n_candidates: 4
+  model: gpt-4o-mini

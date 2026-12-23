@@ -14,7 +14,7 @@ Designing dense reward functions in reinforcement learning is notoriously brittl
 
 | Parameter | Configuration |
 | :--- | :--- |
-| **Tasks (MuJoCo v5)** | `Hopper-v5`, `Pusher-v5` |
+| **Tasks (MuJoCo v5)** | `Hopper-v5` (MuJoCo), `LunarLander-v3` (Box2D) |
 | **RL Algorithm** | PPO (Stable-Baselines3, vectorized envs + `VecNormalize`) |
 | **PPO Budget per Candidate** | `TBD` timesteps (fixed across all candidates and baselines) |
 | **EUREKA Search Budget** | $N =$ `TBD` iterations × $K =$ `TBD` candidates/iteration |

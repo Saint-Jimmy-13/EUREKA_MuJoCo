@@ -1,4 +1,6 @@
+swig
 gymnasium[mujoco]>=1.0.0
+gymnasium[box2d]>=1.0.0
 stable-baselines3>=2.3.0
 torch
 numpy
