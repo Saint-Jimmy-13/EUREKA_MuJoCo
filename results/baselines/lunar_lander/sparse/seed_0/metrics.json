@@ -1,0 +1,139 @@
+{
+  "task_name": "lunar_lander",
+  "env_id": "LunarLander-v3",
+  "mode": "sparse",
+  "seed": 0,
+  "total_timesteps": 400000,
+  "elapsed_seconds": 128.64,
+  "max_fitness": -152.00669871400424,
+  "final_fitness": -152.00669871400424,
+  "mean_fitness": -668.1769028260888,
+  "min_fitness": -3121.6212994809775,
+  "fitness_trajectory": [
+    -950.9412303595985,
+    -1228.7760402363424,
+    -3121.6212994809775,
+    -306.2696420309733,
+    -238.5684353208241,
+    -185.39433452376733,
+    -167.6190402194522,
+    -163.46073898329345,
+    -167.1115683916555,
+    -152.00669871400424
+  ],
+  "ep_length_trajectory": [
+    135.4,
+    168.0,
+    560.2,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+  ],
+  "reward_components": {},
+  "checkpoints": [
+    {
+      "timestep": 40000,
+      "mean_fitness": -950.9412303595985,
+      "std_fitness": 470.08442283138965,
+      "mean_ep_length": 135.4,
+      "mean_default_return": -950.9412303595985,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 80000,
+      "mean_fitness": -1228.7760402363424,
+      "std_fitness": 618.8940453439872,
+      "mean_ep_length": 168.0,
+      "mean_default_return": -1228.7760402363424,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 120000,
+      "mean_fitness": -3121.6212994809775,
+      "std_fitness": 1131.0127632460856,
+      "mean_ep_length": 560.2,
+      "mean_default_return": -3121.6212994809775,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 160000,
+      "mean_fitness": -306.2696420309733,
+      "std_fitness": 18.262285005327062,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -306.2696420309733,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 200000,
+      "mean_fitness": -238.5684353208241,
+      "std_fitness": 22.038068535386543,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -238.5684353208241,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 240000,
+      "mean_fitness": -185.39433452376733,
+      "std_fitness": 19.94998161465224,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -185.39433452376733,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 280000,
+      "mean_fitness": -167.6190402194522,
+      "std_fitness": 20.078162475992144,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -167.6190402194522,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 320000,
+      "mean_fitness": -163.46073898329345,
+      "std_fitness": 18.975349940841213,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -163.46073898329345,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 360000,
+      "mean_fitness": -167.1115683916555,
+      "std_fitness": 27.251029908615486,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -167.1115683916555,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    },
+    {
+      "timestep": 400000,
+      "mean_fitness": -152.00669871400424,
+      "std_fitness": 17.675690658075204,
+      "mean_ep_length": 1000.0,
+      "mean_default_return": -152.00669871400424,
+      "landed_rate": 0.0,
+      "landed_on_pad_rate": 0.0,
+      "reward_components": {}
+    }
+  ]
+}
